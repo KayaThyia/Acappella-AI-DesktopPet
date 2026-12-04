@@ -1,0 +1,8 @@
+# DeepSeek 桌宠联动插件（dsh-desktop-pet）Cordis Bundle Patch
+- insert:
+    - id: dsh-desktop-pet-v7
+      name: 'dsh-desktop-pet'
+      config:
+        enabled: true
+        bridgeUrl: 'http://127.0.0.1:19820'
+        ignoreSubagents: true

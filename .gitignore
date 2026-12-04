@@ -1,0 +1,20 @@
+node_modules/
+dist/
+release/
+out/
+.local/
+audit/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+settings.json
+CODEX_TASK_DESKTOP_PET_MVP.md
+DeepSeek_DesktopPet_MVP_验收报告.md
+
+# DSH plugin personal runtime state (balances, usage, custom config & auto-collected KB)
+plugins/dsh-desktop-pet/runtime-config.json
+plugins/dsh-desktop-pet/usage.json
+plugins/dsh-desktop-pet/knowledge-base.json
+plugins/dsh-desktop-pet/.status.json

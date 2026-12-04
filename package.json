@@ -1,0 +1,32 @@
+{
+  "name": "acappella-ai-desktop-pet",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Acappella (阿卡贝拉) — 开源 3D VRM AI 桌面伙伴，支持多模型/多 Agent 联动、自适应看屏陪看与情绪语音口型",
+  "license": "GPL-3.0-or-later",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "start": "electron .",
+    "shortcut": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/create-desktop-shortcut.ps1",
+    "install:dsh": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-dsh-plugin.ps1",
+    "release:clean": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package-clean-release.ps1",
+    "audit": "node scripts/audit.mjs",
+    "audit:bridge": "node scripts/audit-bridge.mjs"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "3.6.1",
+    "@pixiv/three-vrm-animation": "^3.6.1",
+    "three": "0.180.0",
+    "ws": "8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/three": "0.180.0",
+    "electron": "45.6.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.1"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "dsh-desktop-pet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DeepSeek 桌宠联动插件：实时同步思考链、用户输入情绪、工具运行状态，并向 DSH AI 注册桌宠语音、表情、鱼眼与舞蹈工具。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,27 @@
+<main id="pet">
+    <canvas id="stage" aria-label="可拖动的 VRM 角色"></canvas>
+    <div id="lens-ring" aria-hidden="true"></div>
+    <div id="loading" role="status">正在加载角色…</div>
+    <div id="bubble" role="status" data-hit hidden></div>
+    <nav id="tools" aria-label="桌宠快捷操作" data-hit>
+      <button type="button" id="dsh-hud" class="dsh-hud" hidden title="点击查看 DSH 余额、分账额度与自主闲聊开关">
+        <span class="dsh-hud-top"><i class="dsh-dot"></i><strong id="dsh-hud-bal">DSH 已连</strong></span>
+        <span class="dsh-hud-sub" id="dsh-hud-extra">额外 +0 tok</span>
+      </button>
+      <button type="button" id="companion-open" class="tool-btn" hidden aria-label="常驻陪看" title="一键开启或暂停常驻陪看（看电影/追番/打游戏）"><span class="tool-ico">🎬</span><span id="companion-label">陪看</span></button>
+      <button type="button" id="quick-open" class="tool-btn" aria-label="对话" title="和她对话 · Alt+Space"><span class="tool-ico">💬</span><span>对话</span></button>
+      <button type="button" id="settings-open" class="tool-btn" aria-label="设置" title="配置 AI 接口、语音与互动"><span class="tool-ico">⚙</span><span>设置</span></button>
+      <button type="button" id="lens-open" class="tool-btn" aria-label="鱼眼特写" title="贴脸鱼眼特写"><span class="tool-ico">◉</span><span>鱼眼</span></button>
+      <button type="button" id="dance-open" class="tool-btn" aria-label="随机舞蹈" title="随机跳一支动捕舞蹈"><span class="tool-ico">♪</span><span>跳舞</span></button>
+      <button type="button" id="mute-open" class="tool-btn" aria-label="快捷静音" title="立刻停止朗读并切换静音"><span class="tool-ico" id="mute-ico">🔊</span><span id="mute-label">声音</span></button>
+    </nav>
+    <form id="quick" data-hit hidden>
+      <button type="button" id="quick-dsh" class="pill-btn" hidden title="开启后直接通过 DSH 余额与角色梗库对话；关闭则走桌宠独立 API">DSH</button>
+      <input id="prompt" aria-label="消息" placeholder="和我说点什么…（Enter 发送，Esc 收起）" maxlength="4000" autocomplete="off">
+      <button type="button" id="screen" class="pill-btn" title="看一眼主屏并发送" aria-label="看屏">▣ 看屏</button>
+      <button type="button" id="mic" class="icon" title="开始或结束语音输入" aria-label="语音输入">♩</button>
+      <button type="submit" class="send" title="发送消息" aria-label="发送">↑</button>
+      <button type="button" id="quick-close" class="icon close-sm" title="收起 · Esc" aria-label="关闭对话栏">×</button>
+    </form>
+    <dialog id="settings" data-hit aria-labelledby="settings-title"></dialog>
+  </main>
